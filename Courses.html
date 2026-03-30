@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>My Courses</title>
+<link rel="stylesheet" href="style.css">
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<style>
+  /* Grid */
+.courses-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Course Box */
+.course-box {
+  background: white;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.course-box:hover {
+  transform: translateY(-5px);
+}
+
+/* Image */
+.course-box img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+}
+
+/* Content */
+.course-content {
+  padding: 15px;
+}
+
+.course-content h3 {
+  margin-bottom: 10px;
+}
+
+/* Footer */
+.course-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 10px;
+}
+
+.course-footer button {
+  padding: 6px 12px;
+  border: none;
+  background: #4f46e5;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.course-box img:hover {
+  transform: scale(1.05);
+}
+
+
+</style>
+<body>
+
+<div class="dashboard">
+
+<!-- Sidebar -->
+<aside class="sidebar">
+  <h2>🎓 EduPanel</h2>
+  <ul>
+    <a href="index.html"><li><i class='bx bx-home'></i> Dashboard</li></a>
+    <li class="active"><i class='bx bx-book'></i> My Courses</li>
+    <a href="lessons.html"><li><i class='bx bx-play-circle'></i> Lessons</li></a>
+    <a href="profile.html"><li><i class='bx bx-user'></i> Profile</li></a>
+  </ul>
+</aside>
+
+<!-- Main -->
+<main class="main">
+
+  <!-- Top -->
+  <div class="topbar">
+    <h2>My Courses</h2>
+  </div>
+
+  <!-- Courses -->
+  <div class="courses-grid">
+
+    <!-- Course 1 -->
+    <div class="course-box">
+      <img src="year3.90fdd9b7c7194b773894.png" alt="">
+      
+      <div class="course-content">
+        <h3>Web Development</h3>
+
+        <div class="progress">
+          <div class="progress-bar" style="width: 80%;"></div>
+        </div>
+        <p>80% Completed</p>
+
+        <div class="course-footer">
+          <span class="active-status">In Progress</span>
+          <a href="lessons.html"><button>Continue</button></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Course 2 -->
+    <div class="course-box">
+      <img src="year3.90fdd9b7c7194b773894.png" alt="">
+      
+      <div class="course-content">
+        <h3>UI/UX Design</h3>
+
+        <div class="progress">
+          <div class="progress-bar" style="width: 100%;"></div>
+        </div>
+        <p>Completed</p>
+
+        <div class="course-footer">
+          <span class="active-status">Completed</span>
+          <a href="lessons.html"><button>Review</button></a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Course 3 -->
+    <div class="course-box">
+      <img src="year3.90fdd9b7c7194b773894.png" alt="">
+      
+      <div class="course-content">
+        <h3>Data Science</h3>
+
+        <div class="progress">
+          <div class="progress-bar" style="width: 30%;"></div>
+        </div>
+        <p>30% Completed</p>
+
+        <div class="course-footer">
+          <span class="inactive">Just Started</span>
+          <a href="lessons.html"><button>Start</button></a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</main>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Student Dashboard</title>
+<link rel="stylesheet" href="style.css">
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+
+<style>
+:root {
+  --main-color: #6366f1;
+  --bg: #f8fafc;
+  --card: #fff;
+  --text: #0f172a;
+  --gray: #64748b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+body {
+  background: var(--bg);
+}
+
+a 
+
+/* Layout */
+.dashboard {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  background: linear-gradient(180deg,#1e293b,#0f172a);
+  color: white;
+  padding: 20px;
+}
+
+.sidebar h2 {
+  margin-bottom: 30px;
+}
+
+.sidebar ul li {
+  list-style: none;
+  padding: 12px;
+  margin-bottom: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  display: flex;
+  gap: 10px;
+}
+
+.sidebar ul li:hover {
+  background: rgba(255,255,255,0.1);
+}
+
+.sidebar .active {
+  background: var(--main-color);
+}
+
+/* Main */
+.main {
+  padding: 25px;
+}
+
+/* Topbar */
+.topbar {
+  background: white;
+  padding: 15px 20px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.topbar input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  background: #f1f5f9;
+}
+
+.user {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* Welcome */
+.welcome {
+  margin-bottom: 20px;
+}
+
+.welcome h2 {
+  margin-bottom: 5px;
+}
+
+/* Cards */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: var(--card);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* Continue Learning */
+.continue {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+}
+
+.progress {
+  height: 8px;
+  background: #e2e8f0;
+  border-radius: 10px;
+  margin: 10px 0;
+}
+
+.progress div {
+  height: 100%;
+  background: var(--main-color);
+  border-radius: 10px;
+}
+
+/* Courses */
+.courses {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+}
+
+.course-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+/* Button */
+button {
+  background: var(--main-color);
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* Responsive */
+@media(max-width:768px){
+  .dashboard {
+    grid-template-columns: 1fr;
+  }
+  .sidebar {
+    display: none;
+  }
+  .cards {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<div class="dashboard">
+
+<!-- Sidebar -->
+<aside class="sidebar">
+  <h2>🎓 EduPanel</h2>
+  <ul>
+    <li class="active"><i class='bx bx-home'></i> Dashboard</li>
+    <a href="Courses.html"><li><i class='bx bx-book'></i> My Courses</li></a>
+    <a href="lessons.html"><li><i class='bx bx-play-circle'></i> Lessons</li></a>
+    <a href="profile.html"><li><i class='bx bx-user'></i> Profile</li></a>
+  </ul>
+</aside>
+
+<!-- Main -->
+<main class="main">
+
+  <!-- Topbar -->
+  <div class="topbar">
+    <input type="text" placeholder="Search courses...">
+    <div class="user">
+      <a href="profile.html"><i class='bx bx-user-circle'></i>
+      Mohamed</a>
+    </div>
+  </div>
+
+  <!-- Welcome -->
+  <div class="welcome">
+    <h2>Welcome back, Mohamed 👋</h2>
+    <p>Continue your learning journey</p>
+  </div>
+
+  <!-- Cards -->
+  <div class="cards">
+    <div class="card">
+      <h3>3</h3>
+      <p>My Courses</p>
+    </div>
+
+    <div class="card">
+      <h3>75%</h3>
+      <p>Progress</p>
+    </div>
+
+    <div class="card">
+      <h3>1</h3>
+      <p>Completed</p>
+    </div>
+  </div>
+
+  <!-- Continue -->
+  <div class="continue">
+    <h3>Continue Learning</h3>
+    <p>Web Development - Lesson 8</p>
+
+    <div class="progress">
+      <div style="width:70%"></div>
+    </div>
+
+    <button>Continue</button>
+  </div>
+
+  <!-- Courses -->
+  <div class="courses">
+    <h3>My Courses</h3>
+
+    <div class="course-item">
+      <span>HTML & CSS</span>
+      <span>Completed ✅</span>
+    </div>
+
+    <div class="course-item">
+      <span>JavaScript</span>
+      <span>In Progress 🔥</span>
+    </div>
+
+  </div>
+
+</main>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Lessons</title>
+<link rel="stylesheet" href="style.css">
+<link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+</head>
+<style>
+    .lessons-container {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+/* Video */
+.video-section iframe {
+  width: 100%;
+  height: 300px;
+  border-radius: 16px;
+}
+
+.video-section h3 {
+  margin-top: 10px;
+}
+
+/* Lessons List */
+.lessons-list {
+  background: white;
+  padding: 15px;
+  border-radius: 16px;
+}
+
+.lesson-item {
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.lesson-item:hover {
+  background: #f1f5f9;
+}
+
+.lesson-item.active {
+  background: #4f46e5;
+  color: white;
+}
+
+.lesson-item.done {
+  color: green;
+}
+</style>
+<body>
+
+<div class="dashboard">
+
+<!-- Sidebar -->
+<aside class="sidebar">
+  <h2>🎓 EduPanel</h2>
+  <ul>
+    <a href="index.html"><li><i class='bx bx-home'></i> Dashboard</li></a>
+    <a href="courses.html"><li><i class='bx bx-book'></i> My Courses</li></a>
+    <li class="active"><i class='bx bx-play-circle'></i> Lessons</li>
+    <!-- <li><i class='bx bx-line-chart'></i> Progress</li> -->
+    <a href="profile.html"><li><i class='bx bx-user'></i> Profile</li></a>
+  </ul>
+</aside>
+
+<!-- Main -->
+<main class="main">
+
+  <!-- Top -->
+  <div class="topbar">
+    <h2>Web Development Course</h2>
+  </div>
+
+  <div class="lessons-container">
+
+    <!-- Video Section -->
+    <div class="video-section">
+      <iframe src="https://www.youtube.com/embed/dQw4w9WgXcQ"></iframe>
+      <h3>HTML Basics</h3>
+    </div>
+
+    <!-- Lessons List -->
+    <div class="lessons-list">
+
+      <div class="lesson-item active">
+        <i class='bx bx-play'></i>
+        HTML Basics
+      </div>
+
+      <div class="lesson-item done">
+        <i class='bx bx-check'></i>
+        CSS Layout
+      </div>
+
+      <div class="lesson-item">
+        <i class='bx bx-lock'></i>
+        JavaScript
+      </div>
+
+    </div>
+
+  </div>
+
+</main>
+</div>
+
+</body>
+</html>
